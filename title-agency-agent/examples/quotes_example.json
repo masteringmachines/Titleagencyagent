@@ -1,0 +1,11 @@
+{
+  "agencies": [
+    {"name": "Lakeside Title", "ratings": {"underwriter_claims": 5, "credentials": 5, "local_search": 4, "turnaround": 4, "communication": 5, "security": 5, "remote": 4},
+     "fees": {"title_search_exam": 250, "owner_policy": 1900, "lender_policy": 450, "endorsements": 150, "escrow_closing": 650, "recording": 120, "other": 100}},
+    {"name": "Budget Closings", "ratings": {"underwriter_claims": 3, "credentials": 2, "local_search": 3, "turnaround": 5, "communication": 3, "security": 2},
+     "fees": {"title_search_exam": 150, "owner_policy": 1500, "lender_policy": 300, "endorsements": 0, "recording": 100},
+     "red_flags": ["Would not name underwriter on the phone"]},
+    {"name": "Metro Title & Escrow", "ratings": {"underwriter_claims": 4, "credentials": 4, "local_search": 5, "turnaround": 3, "communication": 4, "security": 4, "remote": 5},
+     "fees": {"title_search_exam": 300, "owner_policy": 2000, "lender_policy": 500, "endorsements": 200, "escrow_closing": 800, "recording": 130, "other": 75}}
+  ]
+}
